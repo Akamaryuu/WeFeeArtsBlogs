@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "覚醒した装備を手に、夕日の砦へ。賞金首 Sunset Hank"
-date: 2026-12-13 01:40:00 +0900
+date: 2026-12-13 01:00:00 +0900
 categories: [guild]
 image: /assets/images/starbound-base-09/07-fort-nova.jpg
 description: "『Starbound冒険日記』第9回。Rubite採掘とガソリンスタンドで在庫処分、Awakening Stationで装備を覚醒させて、賞金首 Sunset Hank の待つ Fort Nova へ。"
